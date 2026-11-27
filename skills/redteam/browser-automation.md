@@ -8,6 +8,9 @@ enabled: true
 
 # 浏览器自动化（headless Chrome）
 
+> **Windows 侧先试 `scrapling` 技能**（`$DSH_HOME/skills/scrapling`）：`scrapling extract fetch "<URL>" out.md --ai-targeted --wait-selector "<sel>" [--solve-cloudflare]` 已装好 patchright Chromium，指纹伪装/CF 过检/正文抽取一步到位，比裸 chromium --dump-dom 省一条清洗链。
+> 下面这套裸 chromium 流程留给 Linux/Kali 侧（无 Python venv 或需完全零依赖时）。
+
 本机：`/usr/bin/chromium` 150.0.7871.181，`DISPLAY=:10.0`，Node v22.23.2。
 
 ## 一、零依赖：chromium 命令行（最稳）
